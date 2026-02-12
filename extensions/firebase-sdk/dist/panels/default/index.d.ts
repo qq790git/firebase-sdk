@@ -1,0 +1,15 @@
+/**
+ * Firebase SDK 配置面板
+ * 运行在编辑器渲染进程中
+ */
+export declare const template = "\n<div style=\"padding: 12px; font-family: sans-serif;\">\n    <h2>Firebase SDK \u914D\u7F6E</h2>\n    <p style=\"color: #aaa; margin-bottom: 16px;\">Firebase SDK \u5FEB\u901F\u63A5\u5165\uFF08Analytics / Crashlytics\uFF09</p>\n\n    <section style=\"margin-bottom: 16px;\">\n        <h3>1. \u5BFC\u5165 google-services.json</h3>\n        <p style=\"color: #ccc; margin-bottom: 8px;\">\u4ECE Firebase \u63A7\u5236\u53F0\u4E0B\u8F7D google-services.json\uFF0C\u7C98\u8D34\u5185\u5BB9\u5230\u4E0B\u65B9\uFF1A</p>\n        <textarea id=\"config-input\" rows=\"6\" style=\"width: 100%; background: #1e1e1e; color: #ddd; border: 1px solid #555; border-radius: 4px; padding: 8px; font-family: monospace; font-size: 12px;\" placeholder='\u7C98\u8D34 google-services.json \u5185\u5BB9...'></textarea>\n        <ui-button id=\"btn-save-config\" type=\"primary\" style=\"margin-top: 8px;\">\u4FDD\u5B58\u914D\u7F6E</ui-button>\n        <p id=\"config-status\" style=\"margin-top: 4px; display: none;\"></p>\n    </section>\n\n    <section style=\"margin-bottom: 16px;\">\n        <h3>2. \u590D\u5236\u811A\u672C\u5230\u9879\u76EE</h3>\n        <p style=\"color: #ccc; margin-bottom: 8px;\">\u5C06 FirebaseManager.ts \u590D\u5236\u5230 assets/Script/ \u76EE\u5F55</p>\n        <ui-button id=\"btn-copy-ts\" type=\"primary\">\u590D\u5236 FirebaseManager.ts \u5230\u9879\u76EE</ui-button>\n        <p id=\"copy-status\" style=\"margin-top: 4px; display: none;\"></p>\n    </section>\n\n    <section style=\"margin-bottom: 16px;\">\n        <h3>3. \u6784\u5EFA Android</h3>\n        <p style=\"color: #ccc;\">\u6784\u5EFA\u65F6\u63D2\u4EF6\u4F1A\u81EA\u52A8\u6CE8\u5165\u4EE5\u4E0B\u5185\u5BB9\uFF1A</p>\n        <ul style=\"color: #ccc; margin-top: 8px;\">\n            <li>google-services.json \u2192 app/</li>\n            <li>FirebaseBridge.java \u2192 app/src/</li>\n            <li>Firebase BOM + Analytics + Crashlytics \u4F9D\u8D56</li>\n            <li>google-services & crashlytics Gradle \u63D2\u4EF6</li>\n            <li>AppActivity \u521D\u59CB\u5316\u4EE3\u7801</li>\n        </ul>\n    </section>\n\n    <section>\n        <h3>Gradle \u4F9D\u8D56\uFF08\u81EA\u52A8\u6CE8\u5165\uFF09</h3>\n        <pre style=\"background: #1e1e1e; padding: 8px; border-radius: 4px; overflow-x: auto; font-size: 12px;\"><code>// \u9879\u76EE\u7EA7 build.gradle\nclasspath 'com.google.gms:google-services:4.4.2'\nclasspath 'com.google.firebase:firebase-crashlytics-gradle:3.0.2'\n\n// app/build.gradle\nimplementation platform('com.google.firebase:firebase-bom:33.7.0')\nimplementation 'com.google.firebase:firebase-analytics'\nimplementation 'com.google.firebase:firebase-crashlytics'</code></pre>\n    </section>\n</div>\n";
+export declare const $: {
+    btnSaveConfig: string;
+    configInput: string;
+    configStatus: string;
+    btnCopyTs: string;
+    copyStatus: string;
+};
+export declare const methods: {};
+export declare function ready(this: any): void;
+export declare function close(): void;

@@ -1,0 +1,16 @@
+{
+    "firebase-sdk": {
+        "title": "Firebase SDK",
+        "description": "Firebase SDK quick integration plugin (Analytics / Crashlytics)",
+        "panel": {
+            "title": "Firebase SDK Config"
+        },
+        "menu": {
+            "open": "Firebase SDK Config"
+        },
+        "builder": {
+            "inject": "Inject Firebase SDK",
+            "injectDesc": "Auto-inject google-services.json, Java bridge, Gradle dependencies and init code on build"
+        }
+    }
+}

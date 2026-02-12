@@ -1,0 +1,53 @@
+{
+    "package_version": 2,
+    "version": "1.0.0",
+    "name": "firebase-sdk",
+    "title": "i18n:firebase-sdk.title",
+    "description": "i18n:firebase-sdk.description",
+    "author": "Developer",
+    "editor": ">=3.8.0",
+    "main": "./dist/main.js",
+    "panels": {
+        "default": {
+            "title": "i18n:firebase-sdk.panel.title",
+            "type": "dockable",
+            "main": "./dist/panels/default/index.js",
+            "size": {
+                "min-width": 400,
+                "min-height": 400,
+                "width": 520,
+                "height": 500
+            }
+        }
+    },
+    "contributions": {
+        "builder": "./dist/builder.js",
+        "menu": [
+            {
+                "path": "i18n:menu.extension",
+                "label": "i18n:firebase-sdk.menu.open",
+                "message": "open-panel"
+            }
+        ],
+        "messages": {
+            "open-panel": {
+                "methods": ["openPanel"]
+            },
+            "copy-ts-to-project": {
+                "methods": ["copy-ts-to-project"]
+            },
+            "save-config": {
+                "methods": ["save-config"]
+            }
+        }
+    },
+    "scripts": {
+        "build": "tsc -b",
+        "watch": "tsc -w"
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "typescript": "^4.9.5",
+        "@types/node": "^18.0.0"
+    }
+}

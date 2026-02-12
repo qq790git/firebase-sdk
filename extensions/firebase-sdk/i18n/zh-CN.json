@@ -1,0 +1,16 @@
+{
+    "firebase-sdk": {
+        "title": "Firebase SDK",
+        "description": "Firebase SDK 快速接入插件（Analytics / Crashlytics）",
+        "panel": {
+            "title": "Firebase SDK 配置"
+        },
+        "menu": {
+            "open": "Firebase SDK 配置"
+        },
+        "builder": {
+            "inject": "注入 Firebase SDK",
+            "injectDesc": "构建时自动注入 google-services.json、Java 桥接文件、Gradle 依赖和初始化代码"
+        }
+    }
+}
